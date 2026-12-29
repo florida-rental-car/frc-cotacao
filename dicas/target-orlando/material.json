@@ -5,14 +5,16 @@
  "descricao": "10 lojas Target em Orlando e região com endereço conferido no site oficial e link do Google Maps. Guia grátis em português.",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Fachada de uma loja Super Target com estacionamento, em Kissimmee, perto de Orlando",
-  "credito": "Michael Rivera / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "Fachada de uma loja Target na Flórida, com o logotipo Target em letras brancas na parede vermelha, a entrada de vidro e palmeiras na frente.",
+  "credito": "The Bushranger / Wikimedia Commons, CC BY-SA 4.0",
   "visao": {
    "aprovada": true,
-   "mostra": "Fachada de uma loja Super Target com estacionamento, em Kissimmee, perto de Orlando",
-   "conferido_em": "2026-12-19",
-   "por": "conferência manual por visão (Claude Code, 19/12/2026)"
-  }
+   "mostra": "Fachada de uma loja Target em Shoppes at Black Diamond (Flórida), vista de perto, com o logotipo Target e a entrada em destaque, céu azul, sem carro na frente.",
+   "motivo": "Troca pedida pela Lara (Marketing): mostrar a fachada da loja.",
+   "conferido_em": "2026-12-29",
+   "por": "visão do Claude Code (T77664)"
+  },
+  "padrao": false
  },
  "itens": [
   {
