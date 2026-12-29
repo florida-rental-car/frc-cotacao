@@ -13,14 +13,16 @@
  "conferido_em": "2026-12-17",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Entrada da loja Macy's dentro de um shopping na Flórida, com um carro esportivo vermelho em exposição",
-  "credito": "MikeKalasnik, CC BY-SA 2.0",
+  "alt": "Entrada da loja Macy’s em um shopping de Orlando, com a fachada e o letreiro macy’s com a estrela vermelha em grande destaque.",
+  "credito": "Miosotis Jade / Wikimedia Commons, CC BY-SA 4.0",
   "visao": {
    "aprovada": true,
-   "mostra": "Entrada da loja Macy's dentro de um shopping na Flórida, com um carro esportivo vermelho em exposição",
-   "conferido_em": "2026-12-18",
-   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-  }
+   "mostra": "Fachada da loja Macy’s num shopping de Orlando, com o letreiro e a estrela vermelha grandes e nítidos, sem carro nem objeto na frente.",
+   "motivo": "Troca pedida pela Lara (Marketing): mais qualidade e a fachada da loja em evidência.",
+   "conferido_em": "2026-12-29",
+   "por": "visão do Claude Code (T77611)"
+  },
+  "padrao": false
  },
  "gratis": 2,
  "itens": [
@@ -121,6 +123,6 @@
  ],
  "revisao": {
   "estado": "em_revisao",
-  "desde": "2026-12-18"
+  "desde": "2026-12-29"
  }
 }
