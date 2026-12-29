@@ -1,106 +1,107 @@
 {
- "slug": "5-carters-pra-garimpar-em-orlando",
- "publicado": true,
- "indexar": true,
- "campanha": "eu-quero",
- "palavra": "EU QUERO",
- "clickup": "17tya5144qk",
- "material": "5 Carter's pra garimpar em Orlando",
- "titulo": "5 Carter's pra garimpar em Orlando",
- "titulo_seo": "5 Carter's pra garimpar em Orlando | Florida Rental Car",
- "descricao": "Separei unidades pra você aproveitar sua viagem!",
- "resumo": "Separei unidades pra você aproveitar sua viagem!",
- "conferido_em": "2026-12-17",
- "capa": {
-  "arquivo": "capa.jpg",
-  "alt": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
-  "credito": "Mike Mozart from Funny YouTube, USA, CC BY 2.0",
-  "visao": {
-   "aprovada": true,
-   "mostra": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
-   "conferido_em": "2026-12-18",
-   "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-  }
- },
- "revisao": {
-  "estado": "em_revisao",
-  "desde": "2026-12-18"
- },
- "gratis": 2,
- "itens": [
-  {
-   "titulo": "Winter Garden Village",
-   "foto": "fotos/01.jpg",
-   "alt": "Pavilhão com torre de relógio no Winter Garden Village",
-   "credito": "Freeholdman12, CC BY 4.0",
-   "visao": {
-    "aprovada": true,
-    "mostra": "Pavilhão com torre de relógio no Winter Garden Village",
-    "conferido_em": "2026-12-18",
-    "por": "conferência manual por visão (Claude Code, 18/12/2026)"
-   },
-   "quando": "",
-   "local": "Winter Garden Village",
-   "endereco": "3049 Daniels Rd, Winter Garden, FL 34787",
-   "texto": ""
+  "slug": "5-carters-pra-garimpar-em-orlando",
+  "publicado": true,
+  "indexar": true,
+  "campanha": "eu-quero",
+  "palavra": "EU QUERO",
+  "clickup": "17tya5144qk",
+  "material": "5 Carter's pra garimpar em Orlando",
+  "titulo": "5 Carter's pra garimpar em Orlando",
+  "titulo_seo": "5 Carter's pra garimpar em Orlando | Florida Rental Car",
+  "descricao": "Separei unidades pra você aproveitar sua viagem!",
+  "resumo": "Separei unidades pra você aproveitar sua viagem!",
+  "conferido_em": "2026-12-17",
+  "capa": {
+    "arquivo": "capa.jpg",
+    "alt": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
+    "credito": "Mike Mozart from Funny YouTube, USA, CC BY 2.0",
+    "visao": {
+      "aprovada": true,
+      "mostra": "Fachada de uma loja Carter's babies and kids em um shopping, com letreiro azul e verde",
+      "conferido_em": "2026-12-18",
+      "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+    }
   },
-  {
-   "titulo": "The Crosslands — Kissimmee",
-   "foto": "",
-   "alt": "",
-   "credito": "",
-   "visao": null,
-   "quando": "",
-   "local": "The Crosslands — Kissimmee",
-   "endereco": "616 Centerview Blvd, Kissimmee, FL 34741",
-   "texto": ""
+  "revisao": {
+    "estado": "revisada",
+    "por": "Lara",
+    "em": "2026-12-29"
   },
-  {
-   "titulo": "Waterford Lakes",
-   "foto": "",
-   "alt": "",
-   "credito": "",
-   "visao": null,
-   "quando": "",
-   "local": "Waterford Lakes",
-   "endereco": "679 N Alafaya Trail, Orlando, FL 32828",
-   "texto": ""
-  },
-  {
-   "titulo": "Lake Buena Vista Factory Stores",
-   "foto": "",
-   "alt": "",
-   "credito": "",
-   "visao": null,
-   "quando": "",
-   "local": "Lake Buena Vista Factory Stores",
-   "endereco": "15501 State Road 535, Orlando, FL 32821",
-   "texto": ""
-  },
-  {
-   "titulo": "Orlando Outlet Marketplace — Clearance",
-   "foto": "",
-   "alt": "",
-   "credito": "",
-   "visao": null,
-   "quando": "",
-   "local": "Orlando Outlet Marketplace — Clearance",
-   "endereco": "5269 International Dr, Orlando, FL 32819",
-   "texto": ""
-  }
- ],
- "faq": [
-  {
-   "p": "O que tem no guia 5 Carter's pra garimpar em Orlando?",
-   "r": "O guia traz 5 lugares: Winter Garden Village, The Crosslands — Kissimmee, Waterford Lakes, Lake Buena Vista Factory Stores, Orlando Outlet Marketplace — Clearance. Cada um com o endereço e o link do Google Maps."
-  },
-  {
-   "p": "O guia é gratuito?",
-   "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
-  },
-  {
-   "p": "O que preciso saber antes de ir?",
-   "r": "Dica: comece por Winter Garden, Crosslands ou Waterford se quiser fugir dos outlets mais turísticos. O movimento e os estoques variam conforme o dia."
-  }
- ]
+  "gratis": 2,
+  "itens": [
+    {
+      "titulo": "Winter Garden Village",
+      "foto": "fotos/01.jpg",
+      "alt": "Pavilhão com torre de relógio no Winter Garden Village",
+      "credito": "Freeholdman12, CC BY 4.0",
+      "visao": {
+        "aprovada": true,
+        "mostra": "Pavilhão com torre de relógio no Winter Garden Village",
+        "conferido_em": "2026-12-18",
+        "por": "conferência manual por visão (Claude Code, 18/12/2026)"
+      },
+      "quando": "",
+      "local": "Winter Garden Village",
+      "endereco": "3049 Daniels Rd, Winter Garden, FL 34787",
+      "texto": ""
+    },
+    {
+      "titulo": "The Crosslands — Kissimmee",
+      "foto": "",
+      "alt": "",
+      "credito": "",
+      "visao": null,
+      "quando": "",
+      "local": "The Crosslands — Kissimmee",
+      "endereco": "616 Centerview Blvd, Kissimmee, FL 34741",
+      "texto": ""
+    },
+    {
+      "titulo": "Waterford Lakes",
+      "foto": "",
+      "alt": "",
+      "credito": "",
+      "visao": null,
+      "quando": "",
+      "local": "Waterford Lakes",
+      "endereco": "679 N Alafaya Trail, Orlando, FL 32828",
+      "texto": ""
+    },
+    {
+      "titulo": "Lake Buena Vista Factory Stores",
+      "foto": "",
+      "alt": "",
+      "credito": "",
+      "visao": null,
+      "quando": "",
+      "local": "Lake Buena Vista Factory Stores",
+      "endereco": "15501 State Road 535, Orlando, FL 32821",
+      "texto": ""
+    },
+    {
+      "titulo": "Orlando Outlet Marketplace — Clearance",
+      "foto": "",
+      "alt": "",
+      "credito": "",
+      "visao": null,
+      "quando": "",
+      "local": "Orlando Outlet Marketplace — Clearance",
+      "endereco": "5269 International Dr, Orlando, FL 32819",
+      "texto": ""
+    }
+  ],
+  "faq": [
+    {
+      "p": "O que tem no guia 5 Carter's pra garimpar em Orlando?",
+      "r": "O guia traz 5 lugares: Winter Garden Village, The Crosslands — Kissimmee, Waterford Lakes, Lake Buena Vista Factory Stores, Orlando Outlet Marketplace — Clearance. Cada um com o endereço e o link do Google Maps."
+    },
+    {
+      "p": "O guia é gratuito?",
+      "r": "Sim. Você informa o nome e o WhatsApp, o guia completo abre na tela e o PDF chega no seu WhatsApp."
+    },
+    {
+      "p": "O que preciso saber antes de ir?",
+      "r": "Dica: comece por Winter Garden, Crosslands ou Waterford se quiser fugir dos outlets mais turísticos. O movimento e os estoques variam conforme o dia."
+    }
+  ]
 }
