@@ -13,19 +13,20 @@
  "conferido_em": "2026-12-22",
  "capa": {
   "arquivo": "capa.jpg",
-  "alt": "Fachada de uma loja Birkenstock numa calçada, com o nome em destaque no toldo, letreiro de madeira e dois bancos ao lado.",
-  "credito": "Rick Obst, CC BY 2.0",
+  "alt": "Mostruário de sandálias e tamancos Birkenstock em uma loja outlet, com o nome Birkenstock bem visível nas bancadas azuis e o ambiente claro.",
+  "credito": "Tbatb / Wikimedia Commons, CC BY-SA 4.0",
   "visao": {
    "aprovada": true,
-   "mostra": "Fachada de uma loja Birkenstock numa calçada, com o nome em destaque no toldo, letreiro de madeira e dois bancos ao lado.",
-   "motivo": "",
-   "conferido_em": "2026-12-22",
-   "por": "visão automática (frc-claude-bot)"
-  }
+   "mostra": "Mostruário Birkenstock de loja outlet, claro e nítido, com o nome da marca legível nas bancadas e muitos modelos de sandália à mostra.",
+   "motivo": "Troca pedida pela Lara (Marketing): foto mais clara e de melhor qualidade.",
+   "conferido_em": "2026-12-29",
+   "por": "visão do Claude Code (T77573)"
+  },
+  "padrao": false
  },
  "revisao": {
   "estado": "em_revisao",
-  "desde": "2026-12-22"
+  "desde": "2026-12-29"
  },
  "gratis": 1,
  "itens": [
