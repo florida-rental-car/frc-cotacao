@@ -296,8 +296,8 @@ const _utmP = new URLSearchParams(window.location.search);
 const UTM = {
   source:   _utmP.get('utm_source')   || 'direto',
   medium:   _utmP.get('utm_medium')   || '',
-  campaign: _utmP.get('utm_campaign') || '',
-  content:  _utmP.get('utm_content')  || ''
+  content:  _utmP.get('utm_content')  || '',
+  campaign: _utmP.get('utm_campaign') || ''
 };
 if (UTM.source !== 'direto') sessionStorage.setItem('frc_utm', JSON.stringify(UTM));
 else { try { Object.assign(UTM, JSON.parse(sessionStorage.getItem('frc_utm') || '{}')); } catch(e){} }
@@ -478,6 +478,7 @@ window.submitLead = async function () {
         console.warn('hq-step1-capture warn:', capData.error);
       }
       kommoLeadId = capData.kommo_lead_id || null;
+      if (capData.ok) contarLead();
     } catch (_) { /* timeout de rede — continua mesmo assim */ }
 
     // Lead confirmado somente após edge responder
@@ -487,7 +488,6 @@ window.submitLead = async function () {
     ctx.hq_confirmado = true;   // ← flag de confirmação backend
     ctx.kommo_lead_id = kommoLeadId;
     leadCapturado = true;
-    contarLead();
 
     document.getElementById('frm-lead')?.remove();
     await addMsg(`${nome} 📱 ${phone}`, 'out');
