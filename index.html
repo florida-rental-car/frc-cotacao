@@ -214,6 +214,7 @@
   w.addEventListener("unhandledrejection", function (e) { enviar(e && e.reason, "", 0, 0); });
 })(window);
 </script>
+<script src="/dicas/assets/rastreio.js" data-pagina="cotacao" data-contato data-google="AW-16807517827,AW-18404872920" defer></script>
 </head>
 <body>
 
@@ -264,7 +265,7 @@
 // ─── CONFIG ────────────────────────────────────────────────────────────
 const EDGE = 'https://abjzskmxfcqsxcoybsdg.supabase.co/functions/v1';
 const ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFianpza214ZmNxc3hjb3lic2RnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzODUzMDEsImV4cCI6MjA4OTk2MTMwMX0.66vI8Aqm9bzi8K9YW-pHGhSWr5ufoG_9i6jei2m9kAA';
-const WA_LINK = 'https://wa.me/14074586695';
+const WA_LINK = 'https://wa.me/14074586695?text=' + encodeURIComponent('Olá! Vim pela página de cotação do site e quero ajuda para alugar um carro.');
 const LOCAIS = {
   1: 'Orlando — Aeroporto (MCO)',
   3: 'Miami — Aeroporto (MIA)',
@@ -295,10 +296,16 @@ const _utmP = new URLSearchParams(window.location.search);
 const UTM = {
   source:   _utmP.get('utm_source')   || 'direto',
   medium:   _utmP.get('utm_medium')   || '',
+  content:  _utmP.get('utm_content')  || '',
   campaign: _utmP.get('utm_campaign') || ''
 };
 if (UTM.source !== 'direto') sessionStorage.setItem('frc_utm', JSON.stringify(UTM));
 else { try { Object.assign(UTM, JSON.parse(sessionStorage.getItem('frc_utm') || '{}')); } catch(e){} }
+
+// Cadastro confirmado = Lead na Meta, 1 vez por sessão. Sem nome, telefone ou e-mail.
+function contarLead() {
+  try { fbq('track', 'Lead', { content_name: 'Cotação site', content_category: UTM.campaign || UTM.source }, { eventID: 'cot-' + sessionId }); } catch (_) {}
+}
 
 // ─── CÂMBIO ────────────────────────────────────────────────────────────
 let CAMBIO_BRL = 5.80;
@@ -344,6 +351,7 @@ function makeOpts(btns) {
     const btn = document.createElement('button');
     btn.className = 'opt' + (b.full ? ' full' : '') + (b.bold ? ' bold' : '') + (b.wa ? ' wa' : '') + (b.secondary ? ' secondary' : '');
     btn.textContent = b.label;
+    btn.dataset.botao = b.wa ? 'whatsapp' : 'opcao';
     btn.onclick = () => { d.remove(); b.fn(); };
     d.appendChild(btn);
   });
@@ -470,6 +478,7 @@ window.submitLead = async function () {
         console.warn('hq-step1-capture warn:', capData.error);
       }
       kommoLeadId = capData.kommo_lead_id || null;
+      if (capData.ok) contarLead();
     } catch (_) { /* timeout de rede — continua mesmo assim */ }
 
     // Lead confirmado somente após edge responder
@@ -942,6 +951,7 @@ async function sendUser() {
       ctx.kommo_lead_id = cap.kommo_lead_id || null;
       ctx.hq_confirmado = true;
       leadCapturado     = true;
+      contarLead();
       document.getElementById('frm-lead')?.remove();
     }
 
@@ -956,6 +966,7 @@ async function sendUser() {
       const waBtn = document.createElement('button');
       waBtn.className = 'opt wa'; waBtn.style.cssText = 'font-size:12.5px;padding:8px 16px;';
       waBtn.textContent = '💬 Falar com atendente agora';
+      waBtn.dataset.botao = 'whatsapp';
       waBtn.onclick = () => window.open(WA_LINK, '_blank');
       waQuick.appendChild(waBtn); addEl(waQuick);
     }

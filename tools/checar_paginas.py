@@ -81,6 +81,11 @@ for f in sorted(raiz.glob("*/material.json")):
     if len(hashes) != len(set(hashes)):
         erro(f, "a mesma foto aparece em dois lugares do guia")
 
+# T98284 (02/01/2027, ordem do CEO "todas as páginas têm que ter pixel"): vale para o repositório inteiro, não só /dicas
+for p in sorted(raiz.parent.rglob("*.html")):
+    t = p.read_text(encoding="utf-8")
+    if "frc-redirect" not in t and "/dicas/assets/rastreio.js" not in t:
+        erro(p, "página sem o rastreio padrão (/dicas/assets/rastreio.js)")
 js = (raiz / "assets/rastreio.js").read_text() + (raiz / "assets/dicas.js").read_text()
 for k in ["946623723392200", "fbq('track','PageView')", "fbq('track','Lead'", "eventID", "hq-step1-capture", "frc-pagina-evento", "source:'instagram_post'"]:
     if k not in js:
